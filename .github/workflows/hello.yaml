@@ -18,5 +18,5 @@ jobs:
     steps:
       - run: echo "Goodbye form ${COURSE}!"
       - run: ls -al
-      - run: echo "{{ secrets.MY_SECRET }}"
+      - run: echo "${{ secrets.MY_SECRET }}"
     
